@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi there, I'm Sailekhana 👋
 
-<!--
-**Sailekhana312/Sailekhana312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **BTech student** passionate about building reliable software, working with databases, and solving real-world problems through code. I am currently looking for **Software Engineering / Data / Backend internships and entry-level opportunities**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, SQL, Java, C++
+- **Databases:** Oracle SQL, MySQL
+- **Web & Tools:** HTML, CSS, JavaScript, Git, GitHub
+- **Core Concepts:** Data Structures & Algorithms, Database Management Systems (DBMS), OOP
+
+---
+
+### 🌱 Currently Learning
+- Building full-stack applications and REST APIs
+- Practicing Data Structures, Algorithms, and advanced SQL queries
+
+---
+
+### 📫 Connect With Me
+- **Email:** [vinnynavaru@gmail.com]
